@@ -1,0 +1,71 @@
+{
+  "domain": "https://www.rosenvvs.com",
+  "retrieved": "2026-12-17",
+  "assets": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/668a64dc6ad29b6fb0971848/65b59e29-f566-442f-8b96-f7164742c206/V%C3%A4rmepump+luft+vatten.jpg?format=1500w",
+      "role": "photo",
+      "alt": "Luftvärmepump Qvantum.",
+      "file": "00-photo.webp",
+      "key": "rosenvvs"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/668a64dc6ad29b6fb0971848/557af632-2981-4658-920c-1ed2ce9f6a12/badrumsrenovering+blandare+duschv%C3%A4gg.jpg?format=1500w",
+      "role": "hero",
+      "alt": "Badrumsrenovering med en stilig lösning med kommod och tvättställlsblandare.",
+      "file": "01-hero.webp",
+      "key": "rosenvvs"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/668a64dc6ad29b6fb0971848/2fe5da15-ad84-4b91-b49b-cee4ab13af0f/Vattenfelsbrytare+med+vattenm%C3%A4tarkonsoll.jpg?format=1500w",
+      "role": "photo",
+      "alt": "Vattenfelsbrytare med översikt på förbrukning och läckage",
+      "file": "02-photo.webp",
+      "key": "rosenvvs"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/668a64dc6ad29b6fb0971848/19a63f07-92f8-4f2b-b088-b9ce8168d5d0/Vattenutkastare+r%C3%B6r+vvs.jpg?format=1500w",
+      "role": "photo",
+      "alt": "Snygg rördragning utan skarv ger en säkrare och billigare installation.",
+      "file": "03-photo.webp",
+      "key": "rosenvvs"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/668a64dc6ad29b6fb0971848/348271ff-6ca5-4165-8c4b-b975e2e2844b/Tv%C3%A4ttst%C3%A4ll.jpg?format=1500w",
+      "role": "photo",
+      "alt": "Byte till en nyare tvättställsblandare ger en mer sparsam användning av vattnet.",
+      "file": "04-photo.webp",
+      "key": "rosenvvs"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/668a64dc6ad29b6fb0971848/c2637928-d685-4f9e-a932-e761e4bf61c6/pump+eget+vatten+prov.jpg?format=1500w",
+      "role": "photo",
+      "alt": "Eget vatten till en bevattning är en bra lösning när man vill hålla kostnaderna nere.",
+      "file": "05-photo.webp",
+      "key": "rosenvvs"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/668a64dc6ad29b6fb0971848/81fea37f-ddde-4d27-b683-f94897e94aa6/brunn+eget+vatten.jpg?format=1500w",
+      "role": "photo",
+      "alt": "Arbete ner i brunn med eget vatten. Aldrig själv, alltid säkert.",
+      "file": "06-photo.webp",
+      "key": "rosenvvs"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/668a64dc6ad29b6fb0971848/6eb4ce22-c9c9-4faa-bdc9-1a305c4f780e/jour+vvs+wc+stol.jpg?format=1500w",
+      "role": "photo",
+      "alt": "\"Nöden har ingen lag\", ibland blir det sena utryckningar!",
+      "file": "07-photo.webp",
+      "key": "rosenvvs"
+    }
+  ],
+  "rating": [
+    4.0,
+    8,
+    "ChIJWSLKN2HjU0YRFsAz7aiEQtI"
+  ],
+  "trustpilot": null,
+  "reco": null,
+  "quotes_source": null,
+  "video": null
+}
